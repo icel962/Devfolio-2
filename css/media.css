@@ -1,0 +1,27 @@
+@media (min-width: 768px) {
+    .col-md-4 {
+        width: 33.3333%;
+        flex: 0 0 auto;
+    }}
+/* xs smart watches */
+@media screen and (width < 640px) {
+  .home h1 {
+    font-weight: 600;
+    font-size: 50px;
+  }}
+
+/* sm smart phones */
+@media screen and (640px <= width < 768px) {
+  .home h1 {
+    font-weight: 600;
+    font-size: 50px;
+  }
+}
+
+/* md tablets  */
+@media screen and (768px <= width < 1024px) {
+  .home h1 {
+    font-weight: 600;
+    font-size: 60px;
+  }
+}
